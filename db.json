@@ -1,0 +1,921 @@
+{
+  "personagens": [
+    {
+      "id": 1,
+      "nome": "Curupira",
+      "regiao": "Norte",
+      "emoji": "🔥",
+      "cor": "#2f6b3a",
+      "tipo": "Protetor da floresta",
+      "origem": "Tupi",
+      "sinopse": "Menino de cabelos de fogo e pés virados para trás que protege as matas.",
+      "historia": "Nas narrativas de povos indígenas de língua tupi, o Curupira é um ser antigo da mata, associado à proteção dos animais e ao perigo de caçar sem medida. Não há uma única história sobre seu nascimento: ele aparece sobretudo como guardião que já habita a floresta e põe à prova quem entra nela.\n\nÉ descrito como um menino ou homem pequeno, muitas vezes de cabelos vermelhos e pés voltados para trás. As pegadas confusas, os assobios e os sons que imitam vozes fazem caçadores perderem o rumo. Em algumas versões, ele espanta ou castiga; em outras, apenas desorienta e deixa escapar quem respeita a mata. Há relatos de oferendas de fumo, mas esse costume também varia de lugar para lugar.",
+      "parecidos": [
+        5,
+        4,
+        14
+      ],
+      "semelhantes": [
+        5,
+        4,
+        11
+      ],
+      "imagem": "img/curupira.svg"
+    },
+    {
+      "id": 2,
+      "nome": "Boto-cor-de-rosa",
+      "regiao": "Norte",
+      "emoji": "🐬",
+      "cor": "#c4577a",
+      "tipo": "Encantado dos rios",
+      "origem": "Amazônica",
+      "sinopse": "Boto que vira um rapaz elegante de chapéu e seduz moças nas festas.",
+      "historia": "A história do boto encantado nasceu e se transformou nas comunidades ribeirinhas da Amazônia, onde o animal faz parte da vida cotidiana e dos rios. Não existe um começo único para a lenda: ela é contada como explicação para encontros misteriosos e, em algumas narrativas antigas, para uma gravidez cujo pai não era conhecido ou não podia ser nomeado.\n\nNa versão mais conhecida, durante uma festa — muitas vezes junina — um boto emerge do rio como um rapaz elegante, vestido de branco e usando chapéu para esconder o orifício no alto da cabeça. Ele dança, conquista a confiança de alguém e desaparece antes do amanhecer, voltando à água. Há variações em que o encantado ajuda pessoas ou assume outras aparências; o chapéu e a festa não aparecem em todos os relatos.",
+      "parecidos": [
+        3,
+        13,
+        6
+      ],
+      "semelhantes": [
+        3,
+        13
+      ],
+      "imagem": "img/boto-cor-de-rosa.svg"
+    },
+    {
+      "id": 3,
+      "nome": "Iara",
+      "regiao": "Norte",
+      "emoji": "🧜‍♀️",
+      "cor": "#2a7f9e",
+      "tipo": "Mãe-d'água",
+      "origem": "Tupi",
+      "sinopse": "Sereia dos rios amazônicos que atrai pescadores com seu canto.",
+      "historia": "Iara — também chamada Uiara ou Mãe-d'Água — é hoje uma das figuras mais conhecidas das histórias de rios brasileiros. A imagem da mulher com cauda de peixe reúne tradições indígenas sobre seres das águas e elementos de sereias europeias; por isso, a personagem e sua origem mudam bastante conforme a região e quem conta.\n\nUma versão popular diz que Iara era uma jovem guerreira admirada e invejada pelos irmãos. Depois de se defender deles, foi lançada ao rio; os peixes a salvaram, e a Lua ou os próprios encantados a transformaram em mulher-peixe. Desde então, seu canto atrai quem se aproxima da água. Em outras narrativas, ela já é um espírito do rio, sem história humana anterior, e pode proteger as águas ou punir quem as desrespeita.",
+      "parecidos": [
+        2,
+        13,
+        4
+      ],
+      "semelhantes": [
+        2,
+        13
+      ],
+      "imagem": "img/iara.svg"
+    },
+    {
+      "id": 4,
+      "nome": "Mapinguari",
+      "regiao": "Norte",
+      "emoji": "👹",
+      "cor": "#6b4a2a",
+      "tipo": "Monstro da floresta",
+      "origem": "Amazônica",
+      "sinopse": "Gigante peludo de um olho só e boca na barriga, com cheiro terrível.",
+      "historia": "O Mapinguari pertence às narrativas da Amazônia, em especial às histórias contadas por pessoas que vivem e trabalham na floresta. Não há um relato único de sua origem: algumas versões dizem que foi um humano que se transformou em criatura depois de quebrar um tabu; outras o apresentam simplesmente como um ser poderoso e antigo da mata.\n\nSeu aspecto também varia. É descrito como gigante peludo, com um olho só, garras e uma boca no ventre, ou como um bicho semelhante a uma preguiça enorme. O urro, o cheiro forte e a resistência de seu couro avisam de sua presença. Em certos relatos, só uma parte vulnerável — muitas vezes o umbigo — pode feri-lo. A criatura persegue caçadores e seringueiros, mas os detalhes mudam entre comunidades.",
+      "parecidos": [
+        1,
+        12,
+        8
+      ],
+      "semelhantes": [
+        1,
+        5,
+        10
+      ],
+      "imagem": "img/mapinguari.svg"
+    },
+    {
+      "id": 5,
+      "nome": "Caipora",
+      "regiao": "Nordeste",
+      "emoji": "🐗",
+      "cor": "#8a5a1f",
+      "tipo": "Protetora da caça",
+      "origem": "Tupi",
+      "sinopse": "Menina indígena de pele escura que cavalga um porco-do-mato e protege os animais.",
+      "historia": "A Caipora vem de tradições indígenas associadas à mata e aos animais; seu nome é ligado a termos tupis para habitantes do mato, embora a explicação varie. Mais do que uma personagem com uma biografia fixa, ela aparece como dona ou protetora da caça, capaz de defender os bichos contra quem caça por diversão ou em excesso.\n\nEm muitas versões é pequena, de cabelos avermelhados, e cavalga um porco-do-mato; em outras, pode surgir como homem ou mulher e confundir os caçadores com assobios e rastros falsos. Quem entra sem respeito pode se perder, voltar sem caça ou ser assustado. Há costumes de deixar fumo como pedido de licença ou agrado, mas não são universais. A história lembra que a caça deve ter limite.",
+      "parecidos": [
+        1,
+        6,
+        4
+      ],
+      "semelhantes": [
+        1,
+        11,
+        6
+      ],
+      "imagem": "img/caipora.svg"
+    },
+    {
+      "id": 6,
+      "nome": "Comadre Fulozinha",
+      "regiao": "Nordeste",
+      "emoji": "🌾",
+      "cor": "#9a6aa8",
+      "tipo": "Protetora das matas",
+      "origem": "Nordestina",
+      "sinopse": "Menina de cabelos longos que protege as matas e castiga quem as maltrata.",
+      "historia": "Comadre Fulozinha, chamada também de Fulôzinha, é uma encantada das matas do Nordeste, especialmente lembrada em Pernambuco e estados vizinhos. Não há uma origem única: algumas pessoas contam que ela é um espírito da floresta; outras, que foi uma menina que morreu e permaneceu encantada. A associação com uma criança sem batismo é uma interpretação presente em certas narrativas cristianizadas, não em todas.\n\nEla costuma aparecer como menina de cabelos muito longos, que protege bichos e plantas e assobia para confundir quem entra na mata. Pode embaraçar cabelos, dar surra com cipó ou fazer o caçador se perder quando este desrespeita o lugar. Em alguns relatos, fumo deixado na trilha a acalma; em outros, o importante é pedir licença e não maltratar os animais.",
+      "parecidos": [
+        5,
+        1,
+        3
+      ],
+      "semelhantes": [
+        5,
+        1
+      ],
+      "imagem": "img/comadre-fulozinha.svg"
+    },
+    {
+      "id": 7,
+      "nome": "Saci-Pererê",
+      "regiao": "Sudeste",
+      "emoji": "🌪️",
+      "cor": "#b3342c",
+      "tipo": "Traquinas",
+      "origem": "Indígena e africana",
+      "sinopse": "Menino de uma perna só, gorro vermelho e cachimbo, que vive pregando peças.",
+      "historia": "O Saci é resultado de muitas camadas da cultura popular brasileira. A figura aparece em relatos indígenas, africanos e europeus que se misturaram ao longo do tempo; por isso não existe uma versão original única. Em diferentes épocas, foi descrito como jovem indígena, menino negro de uma perna só e pequeno ser travesso. O gorro vermelho e o cachimbo tornaram-se marcas conhecidas em versões populares e literárias.\n\nEle surge em redemoinhos, esconde objetos, assusta viajantes e apronta com animais e tarefas da casa. Algumas histórias dizem que o gorro lhe dá poderes e que, se alguém o tomar, pode prendê-lo numa garrafa e obrigá-lo a conceder um pedido. Para capturá-lo, há quem jogue uma peneira no redemoinho ou faça um nó em uma corda. Os truques variam de região para região.",
+      "parecidos": [
+        8,
+        5,
+        9
+      ],
+      "semelhantes": [
+        14,
+        8,
+        9
+      ],
+      "imagem": "img/saci-perere.svg"
+    },
+    {
+      "id": 8,
+      "nome": "Cuca",
+      "regiao": "Sudeste",
+      "emoji": "🐊",
+      "cor": "#3f7d4f",
+      "tipo": "Bruxa",
+      "origem": "Portuguesa e brasileira",
+      "sinopse": "Bruxa com cabeça de jacaré que leva crianças que não dormem.",
+      "historia": "A Cuca tem parentesco com a Coca ou Coco das tradições portuguesas: uma criatura assustadora usada em cantigas e histórias para amedrontar crianças. Ao chegar ao Brasil, esse papão ganhou formas próprias. Não tinha sempre a aparência de jacaré: a imagem de bruxa com cabeça de jacaré e cabelos claros ficou especialmente popular com adaptações literárias e televisivas, entre elas as histórias do Sítio do Picapau Amarelo.\n\nNas cantigas de ninar, a Cuca ronda a casa e leva a criança que não dorme ou desobedece. Em algumas versões é uma velha feiticeira; em outras, um bicho de forma indefinida. A função e os detalhes mudam, mas a personagem conserva o lugar de figura ameaçadora das histórias contadas à noite.",
+      "parecidos": [
+        10,
+        11,
+        7
+      ],
+      "semelhantes": [
+        9,
+        10,
+        7
+      ],
+      "imagem": "img/cuca.svg"
+    },
+    {
+      "id": 9,
+      "nome": "Mula sem Cabeça",
+      "regiao": "Sudeste",
+      "emoji": "🐴",
+      "cor": "#c25a1c",
+      "tipo": "Assombração",
+      "origem": "Ibérica e brasileira",
+      "sinopse": "Mula que solta fogo pelo pescoço e galopa nas noites de quinta para sexta.",
+      "historia": "A Mula sem Cabeça faz parte de uma família de lendas ibéricas sobre maldições e punições sobrenaturais, que ganhou versões brasileiras em diferentes regiões. Uma narrativa muito difundida diz que uma mulher ligada a um padre foi amaldiçoada e transformada em mula. A história reflete antigas regras religiosas e sociais; não há uma explicação única para como a maldição começou.\n\nNas noites de quinta para sexta, a criatura galopa soltando fogo pelo pescoço — em algumas versões, a cabeça está ausente; em outras, é uma labareda que faz parecer que não há cabeça. O som dos cascos anuncia sua passagem. Para quebrar o encanto, certos relatos mandam retirar o freio de ferro, outros falam em feri-la até sangrar ou em alguém assumir a culpa. Os dias, a punição e a libertação variam.",
+      "parecidos": [
+        11,
+        10,
+        7
+      ],
+      "semelhantes": [
+        10,
+        8,
+        11
+      ],
+      "imagem": "img/mula-sem-cabeca.svg"
+    },
+    {
+      "id": 10,
+      "nome": "Lobisomem",
+      "regiao": "Sul",
+      "emoji": "🐺",
+      "cor": "#4a4a5e",
+      "tipo": "Criatura da noite",
+      "origem": "Europeia e brasileira",
+      "sinopse": "Homem que vira lobo nas noites de lua cheia, em especial de sexta-feira.",
+      "historia": "O lobisomem veio de antigas narrativas europeias sobre pessoas que se transformam em lobo, trazidas e reelaboradas no Brasil. Por isso, não existe uma só origem para a maldição. Em muitas versões brasileiras, ela recai sobre o sétimo filho homem de uma família; em outras, a transformação está ligada a uma maldição, a um pacto ou a uma vida considerada pecaminosa.\n\nA pessoa muda sobretudo à noite e percorre estradas, cemitérios ou currais, atacando animais. A lua cheia é muito associada à lenda moderna, mas nem todos os relatos antigos a mencionam. Em certas regiões, a transformação acontece de quinta para sexta ou em noites específicas. Para romper o encanto, algumas versões pedem que o lobisomem seja ferido e sangre; outras dizem que o batismo ou uma mudança de padrinho pode impedir a maldição.",
+      "parecidos": [
+        9,
+        8,
+        11
+      ],
+      "semelhantes": [
+        9,
+        8,
+        4
+      ],
+      "imagem": "img/lobisomem.svg"
+    },
+    {
+      "id": 11,
+      "nome": "Boitatá",
+      "regiao": "Sul",
+      "emoji": "🐍",
+      "cor": "#d9791c",
+      "tipo": "Serpente de fogo",
+      "origem": "Tupi",
+      "sinopse": "Cobra gigante de fogo que protege os campos contra incêndios.",
+      "historia": "Boitatá vem de uma tradição indígena antiga; o nome é geralmente explicado a partir do tupi como algo próximo de “cobra de fogo”, embora a forma e a interpretação do termo também variem. Relatos coloniais já registravam histórias de uma aparição luminosa. A lenda não começou com uma narrativa única: em alguns lugares é uma serpente flamejante; em outros, uma luz errante que surge sobre campos alagados ou perto de rios.\n\nUma versão conta que, depois de uma escuridão ou inundação prolongada, uma cobra comeu os olhos brilhantes dos animais mortos e passou a emitir luz. Em relatos posteriores, o Boitatá protege os campos e a mata, perseguindo quem provoca queimadas. Diz-se que olhar diretamente para ele pode cegar ou enlouquecer. A origem da luz e o papel de guardião mudam conforme a região.",
+      "parecidos": [
+        1,
+        9,
+        4
+      ],
+      "semelhantes": [
+        1,
+        5,
+        9
+      ],
+      "imagem": "img/boitata.svg"
+    },
+    {
+      "id": 12,
+      "nome": "Negrinho do Pastoreio",
+      "regiao": "Sul",
+      "emoji": "🕯️",
+      "cor": "#7a4a2a",
+      "tipo": "Lenda religiosa",
+      "origem": "Gaúcha",
+      "sinopse": "Menino escravizado que ajuda quem perdeu algo, se pedirem com uma vela.",
+      "historia": "O Negrinho do Pastoreio é uma lenda gaúcha que se consolidou no século XIX e foi registrada por escrito por João Simões Lopes Neto em Lendas do Sul. A narrativa se passa no período da escravidão: um menino negro escravizado cuida dos cavalos de um estancieiro. Depois de perder um animal numa corrida, é castigado cruelmente e abandonado num formigueiro. A história denuncia, ainda que em forma religiosa e lendária, a violência da escravidão.\n\nNa manhã seguinte, o menino aparece ileso, acompanhado por Nossa Senhora, e o cavalo desaparecido está com a tropilha. Em algumas versões, ele é declarado livre; em outras, torna-se ajudante de quem perdeu algo. A devoção popular recomenda acender uma vela e pedir sua ajuda, agradecendo quando o objeto é encontrado. Os detalhes do castigo e do milagre variam entre relatos.",
+      "parecidos": [
+        7,
+        10,
+        6
+      ],
+      "semelhantes": [
+        9,
+        10,
+        6
+      ],
+      "imagem": "img/negrinho-do-pastoreio.svg"
+    },
+    {
+      "id": 13,
+      "nome": "Minhocão",
+      "regiao": "Centro-Oeste",
+      "emoji": "🪱",
+      "cor": "#5a3a28",
+      "tipo": "Monstro subterrâneo",
+      "origem": "Pantaneira",
+      "sinopse": "Minhoca gigante que causa desmoronamentos e engole barcos.",
+      "historia": "Minhocão é o nome dado em diferentes relatos a uma criatura gigantesca associada a rios, lagoas e barrancos do interior do Brasil. Não há um mito de origem único: as histórias parecem nascer da tentativa de explicar desmoronamentos, ondas inesperadas, erosões e mudanças nos cursos d'água, fenômenos que impressionavam quem vivia às margens dos rios.\n\nO ser pode ser descrito como uma minhoca enorme, uma serpente ou um peixe comprido. Quando se desloca, faria a terra tremer, abriria valas e derrubaria barrancos; algumas versões dizem que vira canoas. As aparições e o tamanho variam bastante, e o nome também foi aplicado a criaturas de lugares diferentes. Assim, cada comunidade relaciona o Minhocão às paisagens e aos perigos de suas próprias águas.",
+      "parecidos": [
+        4,
+        3,
+        1
+      ],
+      "semelhantes": [
+        2,
+        3,
+        4
+      ],
+      "imagem": "img/minhocao.svg"
+    },
+    {
+      "id": 14,
+      "nome": "Pé-de-Garrafa",
+      "regiao": "Centro-Oeste",
+      "emoji": "🍾",
+      "cor": "#4a6a4a",
+      "tipo": "Monstro da mata",
+      "origem": "Goiana",
+      "sinopse": "Gigante peludo com pegadas redondas como fundos de garrafa que leva quem se perde.",
+      "historia": "O Pé-de-Garrafa é uma assombração das narrativas do Cerrado, especialmente associada ao interior de Goiás. Não se conhece uma história única sobre seu nascimento: sua presença é anunciada pelas pegadas estranhas encontradas em caminhos isolados, que alimentam o mistério sobre quem atravessou a mata.\n\nEm muitos relatos, é um homem alto e peludo, com um pé terminado num formato redondo, semelhante ao fundo de uma garrafa. Em outros, a criatura tem um pé só ou deixa apenas uma marca circular impossível de identificar. Quem segue o rastro pode se perder ou desaparecer. A lenda também servia para afastar crianças e viajantes de matas fechadas e lugares perigosos, embora as aparições e os castigos mudem de local para local.",
+      "parecidos": [
+        4,
+        1,
+        13
+      ],
+      "semelhantes": [
+        4,
+        7,
+        1
+      ],
+      "imagem": "img/pe-de-garrafa.svg"
+    },
+    {
+      "id": 15,
+      "nome": "Cobra Grande",
+      "regiao": "Norte",
+      "emoji": "🐍",
+      "cor": "#1f9d6b",
+      "tipo": "Monstro das águas",
+      "origem": "Amazônia",
+      "sinopse": "Serpente gigante que dorme no fundo dos rios amazônicos.",
+      "historia": "Cobra Grande, ou Boiúna em algumas tradições amazônicas, é uma serpente colossal ligada à força e aos perigos dos rios. Não há uma versão única de sua origem: certos relatos dizem que ela nasceu de uma cobra comum que cresceu além do natural; outros a descrevem como encantada desde sempre ou relacionada a uma criança nascida de uma mulher e de uma cobra.\n\nQuando se move sob a água, faz barrancos cederem, levanta ondas e vira embarcações. Pode surgir como um barco iluminado para atrair viajantes ou como uma cobra de olhos brilhantes. Em algumas narrativas ela é temida; em outras, está ligada à criação de igarapés, lagos e curvas do rio. Os nomes, a aparência e suas intenções mudam de comunidade para comunidade.",
+      "semelhantes": [
+        2,
+        13,
+        26
+      ],
+      "imagem": "img/cobra-grande.svg"
+    },
+    {
+      "id": 16,
+      "nome": "Matinta Perera",
+      "regiao": "Norte",
+      "emoji": "🦉",
+      "cor": "#1f9d6b",
+      "tipo": "Assombração-ave",
+      "origem": "Pará",
+      "sinopse": "Mulher que vira ave agourenta e assobia perto das casas à noite.",
+      "historia": "A Matinta Perera é uma personagem das histórias noturnas do Pará e de outras partes da Amazônia. Em muitos relatos, trata-se de uma pessoa — frequentemente uma mulher idosa — que se transforma em ave ou assume a forma de um pássaro agourento. Outras versões não explicam a transformação e contam apenas sobre o assobio que atravessa a noite.\n\nDepois de rondar as casas, a Matinta pode aparecer na manhã seguinte para cobrar tabaco, café ou outra promessa feita para que o som cessasse. Se a pessoa promete e não cumpre, ela volta ou traz azar, segundo a tradição. Algumas narrativas dizem que a identidade da Matinta passa a outra pessoa quando a antiga morre. A ave, o pedido e o modo de quebrar o encanto variam.",
+      "semelhantes": [
+        24,
+        9,
+        21
+      ],
+      "imagem": "img/matinta-perera.svg"
+    },
+    {
+      "id": 17,
+      "nome": "Uirapuru",
+      "regiao": "Norte",
+      "emoji": "🐦",
+      "cor": "#1f9d6b",
+      "tipo": "Pássaro encantado",
+      "origem": "Amazônia",
+      "sinopse": "Pássaro cujo canto traz sorte no amor.",
+      "historia": "O uirapuru é um pássaro amazônico conhecido por seu canto, que inspirou muitas narrativas e canções. Não existe uma lenda única sobre sua origem: em algumas histórias, é um jovem apaixonado transformado em ave; em outras, a transformação envolve uma jovem, uma disputa amorosa ou um pedido aos seres da floresta.\n\nDiz-se que, quando o uirapuru canta, os outros pássaros se calam para escutá-lo. Por isso, encontrar ou ouvir a ave é considerado sinal de sorte, especialmente no amor, e há quem faça um pedido nesse momento. Em certos lugares, também se acredita que uma pena ou um amuleto ligado ao pássaro traz felicidade, embora capturá-lo seja visto como mau agouro. Os detalhes variam de povo para povo.",
+      "semelhantes": [
+        19,
+        18,
+        6
+      ],
+      "imagem": "img/uirapuru.svg"
+    },
+    {
+      "id": 18,
+      "nome": "Anhangá",
+      "regiao": "Norte",
+      "emoji": "🦌",
+      "cor": "#1f9d6b",
+      "tipo": "Espírito protetor",
+      "origem": "Tupi-guarani",
+      "sinopse": "Espírito que protege os animais e castiga caçadores.",
+      "historia": "Anhangá é um espírito das tradições indígenas, especialmente conhecido em narrativas de língua tupi. Não é simplesmente um monstro: em muitos relatos, protege os animais da caça e pune quem mata sem necessidade. Registros antigos o descrevem como um espírito temido, mas as interpretações mudam entre povos e épocas.\n\nUma de suas aparências mais conhecidas é a de um veado branco com olhos de fogo, que surge diante do caçador e o faz errar o caminho ou atingir a si mesmo. Também pode assumir outras formas ou permanecer invisível. Em certas narrativas, protege uma espécie específica de animal; em outras, a caça inteira. A história ensina a respeitar os limites e a não desperdiçar a vida da floresta.",
+      "semelhantes": [
+        1,
+        5,
+        11
+      ],
+      "imagem": "img/anhanga.svg"
+    },
+    {
+      "id": 19,
+      "nome": "Naiá e a Vitória-régia",
+      "regiao": "Norte",
+      "emoji": "🪷",
+      "cor": "#1f9d6b",
+      "tipo": "Lenda das águas",
+      "origem": "Tupi",
+      "sinopse": "Jovem indígena que virou a flor vitória-régia.",
+      "historia": "A lenda da vitória-régia é contada em diferentes versões amazônicas, e o nome da jovem muda: Naiá, Naia ou Jaci, entre outras formas. A narrativa explica poeticamente a flor que se abre sobre a água e sua relação com a noite, mas não deve ser tomada como uma única história compartilhada por todos os povos indígenas.\n\nNa versão popular, Naiá admira a Lua e sonha em ser escolhida por ela. Ao ver o reflexo lunar num lago, acredita que a Lua desceu à água e mergulha para alcançá-la. Comovida, a Lua a transforma numa planta aquática, cuja flor branca se abre à noite e cuja face rosada recebe a luz do amanhecer. Outras versões alteram o motivo da transformação ou a cor da flor; o vínculo entre a jovem, a Lua e a vitória-régia permanece.",
+      "semelhantes": [
+        3,
+        17,
+        2
+      ],
+      "imagem": "img/naia-e-a-vitoria-regia.svg"
+    },
+    {
+      "id": 20,
+      "nome": "Cabeça-de-Cuia",
+      "regiao": "Nordeste",
+      "emoji": "🥣",
+      "cor": "#e8892b",
+      "tipo": "Assombração de rio",
+      "origem": "Piauí",
+      "sinopse": "Rapaz amaldiçoado que vive no rio Parnaíba.",
+      "historia": "A lenda do Cabeça-de-Cuia é associada ao rio Parnaíba, no Piauí, e explica o aparecimento de uma assombração nas águas. Em uma versão muito conhecida, Crispim, um rapaz pobre e faminto, volta para casa sem conseguir peixe. Num acesso de raiva, agride a própria mãe com um osso ou espinha de peixe; antes de morrer, ela o amaldiçoa. A causa da briga e o objeto usado mudam conforme quem conta.\n\nCrispim é condenado a viver no rio com a cabeça enorme, semelhante a uma cuia. Para se libertar, teria de devorar sete jovens chamadas Maria; outras versões dizem que precisa cumprir uma tarefa impossível ou que a maldição nunca termina. A história é contada para advertir contra a violência e o desrespeito aos pais e para explicar o temor de certos trechos do rio.",
+      "semelhantes": [
+        26,
+        2,
+        12
+      ],
+      "imagem": "img/cabeca-de-cuia.svg"
+    },
+    {
+      "id": 21,
+      "nome": "Papa-Figo",
+      "regiao": "Nordeste",
+      "emoji": "🎒",
+      "cor": "#e8892b",
+      "tipo": "Papão",
+      "origem": "Nordeste",
+      "sinopse": "Homem do saco que assusta crianças desobedientes.",
+      "historia": "Papa-Figo é uma figura de advertência presente em histórias de várias regiões do Nordeste. O nome aparece ligado a diferentes explicações: em algumas, o personagem é um homem rico e doente que procura crianças; em outras, é apenas um papão que as captura. Não há um autor ou acontecimento único que tenha dado origem à lenda, que circula sobretudo pela tradição oral.\n\nA imagem mais comum é a de um homem que carrega um saco e ronda ruas ou caminhos em busca de crianças que estejam sozinhas. Certas versões dizem que ele precisa comer fígado para curar uma doença, o que explica o nome; outras não incluem esse detalhe. Como muitas histórias de papões, servia para alertar as crianças sobre perigos e mantê-las perto de casa, mas os traços do personagem mudam bastante.",
+      "semelhantes": [
+        23,
+        16,
+        8
+      ],
+      "imagem": "img/papa-figo.svg"
+    },
+    {
+      "id": 22,
+      "nome": "Alamoa",
+      "regiao": "Nordeste",
+      "emoji": "👻",
+      "cor": "#e8892b",
+      "tipo": "Fantasma",
+      "origem": "Fernando de Noronha",
+      "sinopse": "Mulher loira e misteriosa que aparece na ilha de Fernando de Noronha.",
+      "historia": "A Alamoa é uma assombração ligada às histórias de Fernando de Noronha. Seu nome é associado por alguns relatos à palavra “alemã”, e sua aparência de mulher loira e muito branca contrasta com o cenário insular onde costuma surgir. Como lenda oral, não tem um começo único nem uma versão definitiva.\n\nEla aparece em noites de luar, atrai homens para grutas, pedras ou lugares isolados e, quando eles se aproximam, revela uma aparência assustadora ou simplesmente desaparece. Em certas versões, guarda tesouros numa caverna e só pode ser encontrada em momentos determinados; em outras, é um espírito que seduz viajantes. A narrativa mistura o fascínio por lugares escondidos com o aviso para não se aventurar sozinho à noite.",
+      "semelhantes": [
+        27,
+        3,
+        6
+      ],
+      "imagem": "img/alamoa.svg"
+    },
+    {
+      "id": 23,
+      "nome": "Quibungo",
+      "regiao": "Nordeste",
+      "emoji": "👹",
+      "cor": "#e8892b",
+      "tipo": "Monstro",
+      "origem": "Afro-brasileira",
+      "sinopse": "Monstro com um buraco nas costas que leva crianças.",
+      "historia": "Quibungo é uma criatura da tradição oral afro-brasileira, especialmente associada à Bahia. Seu nome e alguns aspectos da história são relacionados a matrizes africanas, mas a lenda ganhou características próprias no Brasil. Não há uma narrativa única que conte como surgiu: ela aparece em contos e cantigas transmitidos de geração em geração.\n\nÉ descrito como um bicho-papão, às vezes parecido com um homem ou um animal, com uma abertura enorme nas costas ou na cabeça. Por esse buraco engoliria crianças que encontra. Em outras versões, a boca fica na nuca e o monstro é peludo e desajeitado. Como outras histórias de papões, servia para advertir crianças, mas sua aparência e seu comportamento variam conforme a região.",
+      "semelhantes": [
+        21,
+        8,
+        16
+      ],
+      "imagem": "img/quibungo.svg"
+    },
+    {
+      "id": 24,
+      "nome": "Pisadeira",
+      "regiao": "Sudeste",
+      "emoji": "🕸️",
+      "cor": "#7a5af8",
+      "tipo": "Assombração noturna",
+      "origem": "Interior paulista",
+      "sinopse": "Velha de unhas longas que pisa no peito de quem dorme de barriga cheia.",
+      "historia": "A Pisadeira é uma assombração conhecida em relatos do Sudeste, especialmente do interior paulista e de Minas Gerais. Não há uma origem lendária única: a personagem dá forma a uma experiência real do sono, a paralisia do sono, em que a pessoa desperta sem conseguir se mexer e pode sentir pressão no peito ou perceber uma presença no quarto.\n\nNa história, uma velha magra, de unhas compridas e dedos longos, entra à noite e pisa no peito de quem dormiu de barriga cheia, de costas. A pessoa permanece consciente, mas não consegue pedir ajuda. Em algumas versões, ela fica no telhado antes de entrar; em outras, aparece diretamente sobre a cama. A refeição pesada e a posição de dormir são elementos comuns, mas não aparecem em todas as narrativas.",
+      "semelhantes": [
+        16,
+        9,
+        27
+      ],
+      "imagem": "img/pisadeira.svg"
+    },
+    {
+      "id": 25,
+      "nome": "Mãe-de-Ouro",
+      "regiao": "Sudeste",
+      "emoji": "☄️",
+      "cor": "#7a5af8",
+      "tipo": "Luz encantada",
+      "origem": "Minas Gerais",
+      "sinopse": "Bola de fogo que cruza o céu e marca onde há ouro.",
+      "historia": "A Mãe-de-Ouro é uma luz encantada presente em relatos de regiões mineradoras e rurais do Brasil, com destaque para Minas Gerais. A lenda se desenvolveu em lugares onde ouro e outros minérios eram procurados; o brilho visto no céu ou sobre os morros era interpretado como sinal de riqueza escondida ou como presença protetora. Não existe uma explicação única para seu aparecimento.\n\nGeralmente surge como uma bola de fogo ou uma mulher luminosa que atravessa o céu e indica uma jazida. Em certas versões, protege mulheres maltratadas ou revela ouro a quem precisa; em outras, afasta o ganancioso e pune quem destrói a terra. Também pode ser confundida com luzes errantes. O que ela anuncia — tesouro, aviso ou perigo — muda conforme a comunidade.",
+      "semelhantes": [
+        11,
+        4,
+        29
+      ],
+      "imagem": "img/mae-de-ouro.svg"
+    },
+    {
+      "id": 26,
+      "nome": "Negro d’Água",
+      "regiao": "Sudeste",
+      "emoji": "🌊",
+      "cor": "#7a5af8",
+      "tipo": "Ser das águas",
+      "origem": "Rio São Francisco",
+      "sinopse": "Ser do rio São Francisco que assusta pescadores.",
+      "historia": "Negro d'Água é um encantado das histórias de pescadores e ribeirinhos do rio São Francisco. Não se conhece uma origem única para o personagem; os relatos nasceram e circularam entre comunidades que dependem do rio e conhecem seus redemoinhos, correntezas e perigos. A aparência também muda: pode ser baixo ou forte, ter pele escura e lisa, mãos com membranas ou características de peixe.\n\nCostuma surgir perto de embarcações, virar canoas ou puxar alguém para a água quando é provocado. Em algumas versões, gosta de fumo e recebe uma oferta antes da pescaria; em outras, a oferenda é uma forma de pedir licença. Há histórias em que ele protege o rio e outras em que é apenas uma assombração temida. O comportamento e os costumes variam ao longo do São Francisco.",
+      "semelhantes": [
+        15,
+        13,
+        20
+      ],
+      "imagem": "img/negro-dagua.svg"
+    },
+    {
+      "id": 27,
+      "nome": "Loira do Banheiro",
+      "regiao": "Sudeste",
+      "emoji": "🪞",
+      "cor": "#7a5af8",
+      "tipo": "Lenda urbana",
+      "origem": "Escolas",
+      "sinopse": "Fantasma de uma garota loira que assombra banheiros de escola.",
+      "historia": "A Loira do Banheiro é uma lenda urbana relativamente recente, espalhada por escolas de várias partes do Brasil. Diferentemente de mitos transmitidos por séculos, não há uma origem comprovada ou uma personagem histórica que explique todas as versões. Cada escola adapta o relato ao próprio prédio, e a história costuma ser passada entre estudantes como desafio e brincadeira de susto.\n\nA personagem geralmente é o fantasma de uma jovem loira que morreu ou sofreu um acidente. Para chamá-la, certas versões mandam bater na porta, dar descarga ou repetir seu nome diante do espelho; outras envolvem um ritual diferente. Ela pode aparecer no reflexo, no boxe ou atrás da porta. O número de chamadas, os objetos usados e o motivo de sua morte mudam de escola para escola.",
+      "semelhantes": [
+        22,
+        24,
+        6
+      ],
+      "imagem": "img/loira-do-banheiro.svg"
+    },
+    {
+      "id": 28,
+      "nome": "Salamanca do Jarau",
+      "regiao": "Sul",
+      "emoji": "🦎",
+      "cor": "#2f7fd1",
+      "tipo": "Lagarto encantado",
+      "origem": "Rio Grande do Sul",
+      "sinopse": "Lagarto mágico que vira princesa e guarda um tesouro numa gruta.",
+      "historia": "A Salamanca do Jarau é uma lenda do Rio Grande do Sul ligada a uma gruta real no Cerro do Jarau. A versão literária mais conhecida foi registrada por João Simões Lopes Neto em Lendas do Sul, mas combina elementos que circulavam oralmente e tradições ibéricas e indígenas. Salamanca era nome dado, em antigas histórias europeias, a cavernas de encantamento e tesouros; no pampa, o cenário e os personagens ganharam identidade local.\n\nNo relato, um vaqueano chamado Blau Nunes entra na gruta e enfrenta provas impostas por seres encantados. Entre eles está a Teiniaguá, princesa transformada em lagartixa ou salamandra, que carrega uma pedra brilhante. A promessa de riqueza exige coragem e resistência, e nem todos conseguem sair. O número e a natureza das provas mudam em recontos, enquanto a gruta permanece o centro da narrativa.",
+      "semelhantes": [
+        29,
+        25,
+        3
+      ],
+      "imagem": "img/salamanca-do-jarau.svg"
+    },
+    {
+      "id": 29,
+      "nome": "Teiniaguá",
+      "regiao": "Sul",
+      "emoji": "💎",
+      "cor": "#2f7fd1",
+      "tipo": "Lagarto encantado",
+      "origem": "Guarani",
+      "sinopse": "Lagarto de cabeça brilhante que guarda tesouros nos cerros gaúchos.",
+      "historia": "Teiniaguá é uma figura das lendas do pampa gaúcho, especialmente conhecida por sua ligação com a Salamanca do Jarau. Em relatos registrados por escrito no Rio Grande do Sul, ela é uma princesa moura transformada em lagartixa ou salamandra encantada. A narrativa reúne motivos de contos ibéricos — princesas encantadas, grutas e tesouros — com paisagens e personagens locais.\n\nA criatura traz na cabeça uma pedra luminosa, muitas vezes descrita como um diamante, que denuncia a presença de riqueza. Pode surgir como réptil ou revelar sua forma humana. Quem tenta capturá-la ou tomar o tesouro precisa vencer provas dentro da gruta e pode ficar preso ao encantamento. Em versões populares, a história é contada sem a ligação explícita com a Salamanca; aparência, origem e destino variam.",
+      "semelhantes": [
+        28,
+        25,
+        11
+      ],
+      "imagem": "img/teiniagua.svg"
+    },
+    {
+      "id": 30,
+      "nome": "Urutau",
+      "regiao": "Centro-Oeste",
+      "emoji": "🌙",
+      "cor": "#c9a227",
+      "tipo": "Ave encantada",
+      "origem": "Guarani",
+      "sinopse": "Ave de canto triste que seria uma jovem transformada em pássaro.",
+      "historia": "O urutau é uma ave noturna cuja vocalização longa e melancólica inspirou lendas em diferentes partes da América do Sul. Há narrativas guaranis e versões populares brasileiras, mas elas não formam um único relato. A associação entre seu canto e o choro de alguém ajuda a explicar por que a ave parece lamentar durante a noite.\n\nUma versão conta que uma jovem apaixonada foi separada de seu amado e, tomada pela tristeza, transformou-se em pássaro. Outras ligam a ave a uma mulher que perdeu alguém da família ou a uma pessoa que espera sem fim. O nome da personagem e o motivo da transformação mudam. Na natureza, o urutau se camufla imóvel nos troncos durante o dia, o que também alimenta o mistério sobre seu aparecimento.",
+      "semelhantes": [
+        17,
+        6,
+        16
+      ],
+      "imagem": "img/urutau.svg"
+    },
+    {
+      "id": 31,
+      "nome": "Cobra Norato",
+      "regiao": "Norte",
+      "emoji": "🐍",
+      "cor": "#1f9d6b",
+      "tipo": "Serpente encantada",
+      "origem": "Pará (Marajó)",
+      "sinopse": "Cobra que vira um rapaz bonito e vai às festas das vilas.",
+      "historia": "Cobra Norato, também chamado Honorato, é personagem de narrativas amazônicas, especialmente paraenses. Em uma versão bastante conhecida, uma mulher engravida de uma Cobra Grande e dá à luz gêmeos: Honorato e Maria Caninana. As crianças são serpentes encantadas; Honorato é bondoso, enquanto a irmã faz mal às pessoas e embarcações. Nem todas as comunidades contam essa origem ou os mesmos nomes.\n\nHonorato visita a terra em forma humana, muitas vezes durante festas, e volta ao rio antes do amanhecer. Para libertá-lo do encanto, alguém precisa ter coragem de ferir a serpente e fazê-la sangrar ou derramar leite em sua boca, conforme a versão. Há narrativas em que ele pede ajuda a um soldado ou amigo; em outras, a libertação nunca acontece. A história também aparece em poemas e canções, com finais diferentes.",
+      "semelhantes": [
+        15,
+        2,
+        26
+      ],
+      "imagem": "img/cobra-norato.svg"
+    },
+    {
+      "id": 32,
+      "nome": "Lenda do Guaraná",
+      "regiao": "Norte",
+      "emoji": "🍇",
+      "cor": "#1f9d6b",
+      "tipo": "Lenda de origem",
+      "origem": "Sateré-Mawé",
+      "sinopse": "Do olho de uma criança nasceu a planta do guaraná.",
+      "historia": "A narrativa do guaraná pertence à tradição do povo Sateré-Mawé, povo indígena da região do rio Andirá e de áreas vizinhas da Amazônia. Como toda tradição oral, é contada de maneiras diferentes; não deve ser reduzida a uma lenda genérica nem confundida com uma explicação científica da planta. O guaraná tem importância cultural e histórica para os Sateré-Mawé.\n\nEm uma versão difundida, um casal tem um filho muito querido, cuja vida é interrompida por uma serpente ou por uma força maligna. A comunidade enterra os olhos da criança, e deles nasce uma planta. Seus frutos, com a parte clara ao redor da semente escura, lembram olhos abertos. O guaraná passa a ser entendido como presente que devolve força e vida ao povo. Os responsáveis pela morte da criança e os acontecimentos anteriores mudam conforme a versão.",
+      "semelhantes": [
+        33,
+        36,
+        17
+      ],
+      "imagem": "img/lenda-do-guarana.svg"
+    },
+    {
+      "id": 33,
+      "nome": "Lenda do Açaí",
+      "regiao": "Norte",
+      "emoji": "🫐",
+      "cor": "#1f9d6b",
+      "tipo": "Lenda de origem",
+      "origem": "Pará",
+      "sinopse": "Iaçã, a jovem que virou a palmeira do açaí.",
+      "historia": "A lenda de Iaçã é uma narrativa popular da Amazônia que procura explicar a abundância do açaí em tempos de fome. Não há uma versão única nem uma origem documental confirmada para o conto. A explicação de que “açaí” vem de “Iaçã” escrito ao contrário é uma etimologia popular da lenda, não uma conclusão linguística segura.\n\nNa versão mais conhecida, a aldeia enfrenta escassez de alimentos e o cacique Itaki decide limitar os nascimentos. Quando sua própria filha perde a criança, Iaçã chora e pede ajuda. Ela encontra uma palmeira carregada de frutos escuros, e o povo aprende a aproveitar o alimento; a aldeia sobrevive e a palmeira recebe o nome associado à jovem. Há versões em que Iaçã morre, desaparece ou é transformada na palmeira. A causa da fome e o desfecho também variam.",
+      "semelhantes": [
+        32,
+        36,
+        19
+      ],
+      "imagem": "img/lenda-do-acai.svg"
+    },
+    {
+      "id": 34,
+      "nome": "Boi-Bumbá",
+      "regiao": "Norte",
+      "emoji": "🐂",
+      "cor": "#1f9d6b",
+      "tipo": "Folguedo e lenda",
+      "origem": "Amazonas (Parintins)",
+      "sinopse": "O boi favorito do fazendeiro que morre e ressuscita.",
+      "historia": "O Boi-Bumbá é ao mesmo tempo uma narrativa encenada e uma tradição festiva, com expressões próprias em vários estados. A história do boi circulou em autos populares e festas do Norte e do Nordeste, misturando influências indígenas, africanas e europeias. Em Parintins, no Amazonas, a brincadeira se tornou um grande festival, mas o enredo e a forma de apresentação variam conforme a região e o grupo.\n\nNo enredo mais conhecido, Catirina, grávida, deseja comer a língua do boi favorito do patrão. Seu companheiro, Pai Francisco, mata o animal para atender ao pedido. Descoberto, precisa explicar o ocorrido; um curandeiro ou pajé é chamado e o boi ressuscita, encerrando a tensão com música e dança. Há versões em que o boi morre de outra forma ou é curado por personagens diferentes. A celebração é muito mais ampla que esse resumo e tem protagonistas e símbolos próprios.",
+      "semelhantes": [
+        43,
+        42,
+        11
+      ],
+      "imagem": "img/boi-bumba.svg"
+    },
+    {
+      "id": 35,
+      "nome": "Capelobo",
+      "regiao": "Norte",
+      "emoji": "🐗",
+      "cor": "#1f9d6b",
+      "tipo": "Criatura da mata",
+      "origem": "Pará e Maranhão",
+      "sinopse": "Criatura de focinho comprido que ataca animais na mata.",
+      "historia": "Capelobo é uma criatura das histórias de mata do Pará e do Maranhão. Não há uma narrativa consensual sobre sua origem: algumas versões o apresentam como pessoa transformada em bicho, enquanto outras o descrevem como animal encantado que sempre viveu na floresta. O nome e a aparência mudam entre relatos locais.\n\nÉ frequentemente descrito com corpo humano e focinho comprido de anta, tamanduá ou porco, e pode ter pelos escuros e garras. Persegue animais e, em algumas histórias, ameaça caçadores. Seu grito e os rastros incomuns são sinais para voltar antes que escureça. Em recontos, muda o tamanho, o número de patas e até a forma de atacar; não existe um retrato definitivo do Capelobo.",
+      "semelhantes": [
+        4,
+        1,
+        10
+      ],
+      "imagem": "img/capelobo.svg"
+    },
+    {
+      "id": 36,
+      "nome": "Lenda da Mandioca",
+      "regiao": "Norte",
+      "emoji": "🌿",
+      "cor": "#1f9d6b",
+      "tipo": "Lenda de origem",
+      "origem": "Tupi",
+      "sinopse": "A menina Mani que deu origem à mandioca.",
+      "historia": "A história de Mani é uma lenda de origem contada em versões brasileiras de matriz tupi, sobre a descoberta da mandioca. Existem muitas variantes e o conto não representa, por si só, a diversidade dos povos indígenas que cultivam essa planta há muito tempo. A associação do nome “mandioca” com “Mani-oca”, a casa de Mani, é uma explicação popular da narrativa, não necessariamente a origem linguística comprovada da palavra.\n\nNa versão mais conhecida, Mani nasce de maneira misteriosa e cresce sem causar preocupação à família. Ela morre ainda criança e é enterrada dentro da casa ou perto dela. Algum tempo depois, uma planta desconhecida brota no local. Ao cavarem a terra, os familiares encontram uma raiz branca e nutritiva, que passam a cultivar. A menina, a planta e o lugar do enterro mudam em outras versões, mas a lenda relaciona a raiz à memória e à vida da comunidade.",
+      "semelhantes": [
+        33,
+        32,
+        19
+      ],
+      "imagem": "img/lenda-da-mandioca.svg"
+    },
+    {
+      "id": 37,
+      "nome": "Icamiabas",
+      "regiao": "Norte",
+      "emoji": "🏹",
+      "cor": "#1f9d6b",
+      "tipo": "Guerreiras míticas",
+      "origem": "Amazônia",
+      "sinopse": "Mulheres guerreiras que viviam sem homens na floresta.",
+      "historia": "Icamiabas é o nome pelo qual cronistas europeus descreveram, a partir do século XVI, mulheres guerreiras que diziam viver sem homens numa região amazônica. Esses relatos coloniais foram influenciados por histórias europeias sobre as Amazonas e não comprovam, por si sós, a existência de uma sociedade exatamente como a imaginada pelos cronistas. Há também tradições indígenas sobre mulheres, rios e amuletos que foram misturadas a essas narrativas.\n\nNas versões populares, as Icamiabas vivem em uma comunidade própria e recebem visitantes homens em determinada época do ano. As crianças ficam com as mães, e os visitantes partem depois. Os muiraquitãs, pequenas peças verdes associadas às mulheres guerreiras, são descritos como presentes ou amuletos de proteção. A origem, o papel das pedras e o modo de vida das Icamiabas mudam muito de relato para relato.",
+      "semelhantes": [
+        19,
+        3,
+        17
+      ],
+      "imagem": "img/icamiabas.svg"
+    },
+    {
+      "id": 38,
+      "nome": "Jaci, a Lua",
+      "regiao": "Norte",
+      "emoji": "🌕",
+      "cor": "#1f9d6b",
+      "tipo": "Divindade",
+      "origem": "Tupi",
+      "sinopse": "Divindade tupi da Lua, protetora dos apaixonados.",
+      "historia": "Jaci é associada à Lua em narrativas de língua tupi, mas as tradições indígenas são diversas e não compartilham uma mitologia única. Parte do que hoje se conta sobre Jaci e outras divindades foi registrada por missionários e autores não indígenas, que por vezes aproximaram conceitos diferentes. Por isso, descrições como “deusa dos apaixonados” são interpretações populares, não uma definição que valha para todos os povos.\n\nEm versões difundidas no Brasil, Jaci percorre o céu à noite e aparece ao lado de Guaraci, ligado ao Sol. Algumas histórias os tratam como companheiros; outras fazem deles irmãos ou personagens de narrativas diferentes. A Lua pode ser relacionada às plantas, à fertilidade e à passagem do tempo. Seus poderes e relações mudam conforme a fonte e a comunidade que reconta a história.",
+      "semelhantes": [
+        37,
+        30,
+        19
+      ],
+      "imagem": "img/jaci-a-lua.svg"
+    },
+    {
+      "id": 39,
+      "nome": "Iemanjá",
+      "regiao": "Nordeste",
+      "emoji": "🐚",
+      "cor": "#e8892b",
+      "tipo": "Rainha do mar",
+      "origem": "Afro-brasileira (Bahia)",
+      "sinopse": "Orixá do mar, protetora de pescadores e mães.",
+      "historia": "Iemanjá é um orixá reverenciado em religiões de matriz africana. Seu culto tem raízes iorubás: na África Ocidental, Yemoja é ligada sobretudo a águas doces e à maternidade; no Brasil, as histórias e práticas se transformaram na diáspora e Iemanjá passou a ser fortemente associada ao mar. As tradições religiosas não são todas iguais, e a divindade não se reduz a uma personagem de lenda.\n\nNo Brasil, narrativas populares a chamam de mãe dos orixás ou rainha do mar e contam que ela acolhe quem enfrenta as águas. Em 2 de fevereiro, a celebração de Salvador reúne devotos que levam flores e oferendas; em outras cidades, homenagens acontecem em outras datas, inclusive na virada do ano. Os relatos sobre sua origem, família e atributos variam entre tradições e casas religiosas.",
+      "semelhantes": [
+        3,
+        2,
+        15
+      ],
+      "imagem": "img/iemanja.svg"
+    },
+    {
+      "id": 40,
+      "nome": "Cabra-Cabriola",
+      "regiao": "Nordeste",
+      "emoji": "🐐",
+      "cor": "#e8892b",
+      "tipo": "Bicho-papão",
+      "origem": "Nordeste",
+      "sinopse": "Cabra monstruosa que pega crianças malcriadas.",
+      "historia": "Cabra-Cabriola é uma figura de histórias de medo infantil contadas em partes do Nordeste. Como ocorre com muitos papões, não há uma origem ou aparência definitiva: o nome aparece em cantigas e relatos orais, transmitidos de família em família. Em alguns lugares é uma cabra monstruosa; em outros, aproxima-se de uma criatura que ronda telhados e portas.\n\nA versão mais comum descreve chifres grandes, voz assustadora e visitas noturnas a crianças que ficam acordadas ou saem de casa. Algumas cantigas dizem que ela leva a criança; outras só anunciam que está chegando. O enredo servia para incentivar que os pequenos fossem dormir e não se afastassem sozinhos, e os versos e traços do animal mudam bastante de região para região.",
+      "semelhantes": [
+        21,
+        23,
+        44
+      ],
+      "imagem": "img/cabra-cabriola.svg"
+    },
+    {
+      "id": 41,
+      "nome": "Padre sem Cabeça",
+      "regiao": "Nordeste",
+      "emoji": "⛪",
+      "cor": "#e8892b",
+      "tipo": "Assombração",
+      "origem": "Nordeste",
+      "sinopse": "Padre sem cabeça que anda pelas ruas antigas.",
+      "historia": "O Padre sem Cabeça é uma assombração que aparece em relatos de diferentes cidades brasileiras, inclusive no Nordeste. Não existe um caso único comprovado que explique a lenda. Ela combina o medo de aparições em ruas antigas com histórias sobre religiosos mortos, culpas e segredos que não puderam ser revelados.\n\nA figura costuma surgir perto de igrejas, cemitérios ou caminhos pouco iluminados, usando batina e sem cabeça — ou com uma luz onde deveria estar o rosto. Algumas versões dizem que foi punido por um crime; outras não explicam sua morte e afirmam apenas que continua caminhando à noite. A recomendação de rezar ou não segui-lo também varia. O cenário e a história particular mudam conforme a cidade.",
+      "semelhantes": [
+        9,
+        45,
+        24
+      ],
+      "imagem": "img/padre-sem-cabeca.svg"
+    },
+    {
+      "id": 42,
+      "nome": "Dom Sebastião",
+      "regiao": "Nordeste",
+      "emoji": "👑",
+      "cor": "#e8892b",
+      "tipo": "Touro encantado",
+      "origem": "Maranhão",
+      "sinopse": "Rei desaparecido que vive encantado nos Lençóis Maranhenses.",
+      "historia": "A lenda maranhense parte de um fato histórico: o rei português Dom Sebastião desapareceu na batalha de Alcácer-Quibir, no Marrocos, em 1578. A esperança de que ele retornaria ficou conhecida como sebastianismo e atravessou o Atlântico com a cultura portuguesa. No Maranhão, essa expectativa se misturou a tradições locais e ao imaginário de encantamentos.\n\nEm uma versão, o rei aparece como um touro negro com uma estrela brilhante na testa, que corre pelos Lençóis Maranhenses ou pela ilha dos Lençóis. Diz-se que, quando o animal for desencantado, Dom Sebastião voltará e uma mudança extraordinária ocorrerá. Há versões que situam o encantamento em lugares diferentes e descrevem o touro de outros modos. A lenda não é um relato histórico do destino do rei, mas uma tradição religiosa e popular.",
+      "semelhantes": [
+        34,
+        25,
+        39
+      ],
+      "imagem": "img/dom-sebastiao.svg"
+    },
+    {
+      "id": 43,
+      "nome": "Boi da Cara Preta",
+      "regiao": "Nordeste",
+      "emoji": "🐃",
+      "cor": "#e8892b",
+      "tipo": "Bicho-papão",
+      "origem": "Nordeste",
+      "sinopse": "Boi que vem buscar criança que não quer dormir.",
+      "historia": "O Boi da Cara Preta é conhecido sobretudo por uma cantiga de ninar transmitida oralmente em muitas famílias brasileiras. Não há uma origem única registrada para a canção, e seus versos mudam: em algumas versões, o boi leva a criança; em outras, apenas aparece para assustá-la se ela não dormir.\n\nA figura do boi de aspecto ameaçador se aproxima de outros papões da tradição popular, mas não deve ser confundida automaticamente com o Boi-Bumbá, que é uma brincadeira festiva com enredo próprio. A cantiga transforma um animal familiar em personagem de medo e humor, usada por adultos para embalar ou convencer a criança a ir para a cama. A cor, o destino e a atitude do boi variam de casa para casa.",
+      "semelhantes": [
+        44,
+        40,
+        21
+      ],
+      "imagem": "img/boi-da-cara-preta.svg"
+    },
+    {
+      "id": 44,
+      "nome": "Tutu-Marambá",
+      "regiao": "Nordeste",
+      "emoji": "👁️",
+      "cor": "#e8892b",
+      "tipo": "Bicho-papão",
+      "origem": "Nordeste",
+      "sinopse": "Monstro de olhos grandes que assusta crianças.",
+      "historia": "Tutu-Marambá é um papão citado em cantigas de ninar e histórias populares brasileiras. O nome aparece em variantes como Tutu, Tutu-Zambê e outras formas regionais; “tutu” também é usado como nome genérico de bicho-papão. Não se conhece um conto único que explique sua origem ou fixe sua aparência.\n\nÀs vezes é descrito como criatura de olhos grandes que se esconde nos cantos escuros; em outros relatos, não tem forma definida e só é anunciado na cantiga. Pode vir buscar a criança que não dorme ou desobedece. A função é semelhante à de outros personagens que ajudam a compor canções de ninar, mas os versos e o aspecto mudam de acordo com a região e a família.",
+      "semelhantes": [
+        43,
+        23,
+        40
+      ],
+      "imagem": "img/tutu-maramba.svg"
+    },
+    {
+      "id": 45,
+      "nome": "Corpo-Seco",
+      "regiao": "Sudeste",
+      "emoji": "💀",
+      "cor": "#7a5af8",
+      "tipo": "Assombração",
+      "origem": "Interior de Minas e São Paulo",
+      "sinopse": "Alma tão má que a terra se recusa a receber.",
+      "historia": "Corpo-Seco é uma assombração de relatos do interior do Sudeste e de outras regiões. A lenda não aponta uma pessoa histórica única: fala de alguém lembrado como tão cruel que, depois de morrer, teria sido rejeitado pela terra e também pelo céu. Em algumas versões, nem os animais aceitam o corpo; em outras, a maldição nasce de maus-tratos à própria mãe ou à família.\n\nO cadáver ressequido permanece preso ao mundo e aparece em árvores, estradas ou cemitérios, assustando quem passa à noite. Há relatos em que ele ataca viajantes; em outros, apenas observa e desaparece. A aparência e os pecados atribuídos ao personagem variam, mas a ideia central é a de uma alma incapaz de descansar por causa de suas ações.",
+      "semelhantes": [
+        9,
+        10,
+        41
+      ],
+      "imagem": "img/corpo-seco.svg"
+    },
+    {
+      "id": 46,
+      "nome": "Dama de Branco",
+      "regiao": "Sudeste",
+      "emoji": "🕊️",
+      "cor": "#7a5af8",
+      "tipo": "Lenda urbana",
+      "origem": "Estradas do Sudeste",
+      "sinopse": "Mulher de vestido branco que some na estrada.",
+      "historia": "A Dama de Branco faz parte de uma família internacional de lendas de fantasmas, adaptada a estradas e cidades brasileiras. Não há uma origem nacional única: cada local pode associar a aparição a uma mulher que morreu tragicamente, a uma noiva abandonada ou a alguém que procura um parente. Muitas histórias são transmitidas como relatos de quem diz ter presenciado o encontro.\n\nA figura costuma usar vestido branco e pedir carona; depois de entrar no carro, desaparece sem que a porta seja aberta. Em outras versões, surge perto de cemitérios, igrejas, pontes ou curvas perigosas, e não fala com ninguém. O motivo de sua morte e o lugar da aparição mudam conforme a cidade. Por isso, é melhor entendê-la como uma lenda urbana com muitas versões, não como um único caso comprovado.",
+      "semelhantes": [
+        27,
+        22,
+        24
+      ],
+      "imagem": "img/dama-de-branco.svg"
+    },
+    {
+      "id": 47,
+      "nome": "Naipi e Tarobá",
+      "regiao": "Sul",
+      "emoji": "💧",
+      "cor": "#2f7fd1",
+      "tipo": "Lenda de origem",
+      "origem": "Guarani (Paraná)",
+      "sinopse": "Casal que originou as Cataratas do Iguaçu.",
+      "historia": "Naipi e Tarobá é uma lenda guarani associada às Cataratas do Iguaçu, no Paraná. Como outras narrativas de origem ligadas a uma paisagem, há diferentes formas de contá-la. Em versões registradas, Naipi é escolhida para ser oferecida a M'Boy, uma grande serpente ou divindade ligada ao rio, enquanto Tarobá é um guerreiro que se apaixona por ela.\n\nOs dois fogem numa canoa, mas M'Boy descobre a fuga e abre o leito do rio, formando as cataratas. Naipi é transformada em rocha e Tarobá em palmeira, condenados a permanecer diante um do outro. Em recontos, os nomes, o motivo da escolha de Naipi e a forma da punição mudam. A lenda é uma narrativa cultural sobre o lugar, não uma explicação geológica da formação das quedas.",
+      "semelhantes": [
+        19,
+        3,
+        28
+      ],
+      "imagem": "img/naipi-e-taroba.svg"
+    },
+    {
+      "id": 48,
+      "nome": "Maria Degolada",
+      "regiao": "Sul",
+      "emoji": "🕯️",
+      "cor": "#2f7fd1",
+      "tipo": "Lenda urbana",
+      "origem": "Rio Grande do Sul",
+      "sinopse": "Jovem que virou santa popular no Sul.",
+      "historia": "Maria Degolada é uma devoção popular de Porto Alegre, associada ao Morro da Conceição e a uma mulher assassinada no fim do século XIX. Relatos locais costumam identificá-la como Maria Francelina, mas os detalhes biográficos e as versões do crime nem sempre coincidem; é importante distinguir a memória religiosa popular de uma narrativa histórica plenamente documentada.\n\nDepois de sua morte violenta, pessoas passaram a visitar seu túmulo ou um lugar de devoção para pedir ajuda e agradecer graças alcançadas. Velas, flores e placas de agradecimento fazem parte da tradição. Com o tempo, a história ganhou elementos de assombração e milagre, e Maria passou a ser chamada de santa popular, sem canonização pela Igreja Católica. As circunstâncias de sua vida e morte variam nos relatos.",
+      "semelhantes": [
+        46,
+        12,
+        22
+      ],
+      "imagem": "img/maria-degolada.svg"
+    },
+    {
+      "id": 49,
+      "nome": "Lenda da Erva-Mate",
+      "regiao": "Centro-Oeste",
+      "emoji": "🍃",
+      "cor": "#c9a227",
+      "tipo": "Lenda de origem",
+      "origem": "Guarani",
+      "sinopse": "Presente das divindades a quem acolheu estranhos.",
+      "historia": "A lenda da erva-mate circula em versões guaranis e em recontos populares do Sul do Brasil, Paraguai e países vizinhos. Uma narrativa conhecida fala de seres celestes que visitam a Terra disfarçados e são acolhidos por uma família. O nome dos visitantes e o parentesco entre eles mudam de uma versão para outra; em algumas, aparecem a Lua e a Nuvem.\n\nUm homem idoso oferece hospitalidade apesar de ter pouco, e recebe como recompensa a planta da erva-mate, que daria vigor e companhia às pessoas. Em certas versões, uma das visitantes se transforma na planta ou ensina como prepará-la. A história valoriza a generosidade e a partilha, ideias também presentes no costume de tomar chimarrão ou tereré em roda. Não há uma única narrativa que explique toda a diversidade desse hábito.",
+      "semelhantes": [
+        32,
+        33,
+        18
+      ],
+      "imagem": "img/lenda-da-erva-mate.svg"
+    },
+    {
+      "id": 50,
+      "nome": "Tupã",
+      "regiao": "Centro-Oeste",
+      "emoji": "⚡",
+      "cor": "#c9a227",
+      "tipo": "Divindade",
+      "origem": "Tupi-guarani",
+      "sinopse": "Divindade tupi-guarani do trovão.",
+      "historia": "Tupã é uma figura importante em narrativas de língua tupi, mas a ideia de uma divindade única com atributos iguais para todos os povos indígenas é simplificadora. Escritos missionários do período colonial usaram “Tupã” para traduzir o Deus cristão; mais tarde, livros e recontos populares consolidaram a imagem de Tupã como senhor do trovão. As tradições indígenas são diversas e não têm uma só versão.\n\nEm narrativas populares, Tupã manifesta sua força no trovão e na tempestade, trazendo chuva e renovação. Alguns relatos o aproximam de Guaraci e Jaci; outros não estabelecem essa família. Seu papel como criador, protetor ou força celeste muda de acordo com a fonte. É mais preciso entender essas histórias em seus contextos específicos do que tratar Tupã como personagem idêntico em todas as culturas indígenas.",
+      "semelhantes": [
+        38,
+        18,
+        15
+      ],
+      "imagem": "img/tupa.svg"
+    }
+  ]
+}
